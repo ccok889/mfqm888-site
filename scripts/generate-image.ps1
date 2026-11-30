@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$Prompt,
     [Parameter(Mandatory = $true)][string]$Output,
-    [string]$Model = 'gpt-image-2.5',
+    [string]$Model = 'gpt-image-2.6',
     [ValidateSet('high','medium','low','auto')][string]$Quality = 'high'
 )
 $ErrorActionPreference = 'Stop'
@@ -19,7 +19,7 @@ if (!$destination.StartsWith($projectRoot + [IO.Path]::DirectorySeparatorChar, [
     throw 'Output must stay inside the project directory.'
 }
 if (Test-Path -LiteralPath $destination) { throw 'Output already exists; choose a new filename.' }
-if ($Model -eq 'gpt-image-2-1k') { throw 'gpt-image-2-1K is a token group, not the image model. Use gpt-image-2.5.' }
+if ($Model -eq 'gpt-image-2-1k') { throw 'gpt-image-2-1K is a token group, not the image model. Use gpt-image-2.6.' }
 & $pythonRuntime $generator --model $Model --quality $Quality --prompt $Prompt --output $destination
 if ($LASTEXITCODE -ne 0) { throw 'Image task failed. Preserve any reported task ID; do not automatically resubmit.' }
 if (!(Test-Path -LiteralPath $destination)) { throw 'API adapter did not save an image.' }
