@@ -1,5 +1,96 @@
 [
   {
+    "title": "西安手稿照片里压着另一张纸，先移开还是先拍照",
+    "url": "city/xian/xian-handwriting-note-20261210.html",
+    "keywords": "西安 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "覆盖在手稿上的便签或文件可能遮住边缘。移动之前留一张现状照片，再分别拍摄两张纸的完整内容。",
+    "image": "assets/images/news-xian-20261210.webp"
+  },
+  {
+    "title": "天津工作记录跨了多本本子，怎样建立可回查的页码",
+    "url": "city/tianjin/tianjin-handwriting-note-20261210.html",
+    "keywords": "天津 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "同一件工作的记录可能分散在不同笔记本。用本册编号加页码建立索引，避免只记一个容易重复的数字。",
+    "image": "assets/images/news-tianjin-20261210.webp"
+  },
+  {
+    "title": "苏州工程验收单的手写日期，怎样与表格版本对应",
+    "url": "city/suzhou/suzhou-handwriting-note-20261210.html",
+    "keywords": "苏州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "表格可能在打印后更新过字段。先记下文件版本或表头，再标注手写日期出现的具体位置。",
+    "image": "assets/images/news-suzhou-20261210.webp"
+  },
+  {
+    "title": "重庆手写清单被折过几次，折线附近怎样补拍",
+    "url": "city/chongqing/chongqing-handwriting-note-20261210.html",
+    "keywords": "重庆 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "反复折叠的纸张会在不同方向留下压痕。补拍时不要强行压平，可以先留全貌，再用侧光记录折线。",
+    "image": "assets/images/news-chongqing-20261210.webp"
+  },
+  {
+    "title": "武汉收据上印刷字和手写字挨在一起，怎样标注位置",
+    "url": "city/wuhan/wuhan-handwriting-note-20261210.html",
+    "keywords": "武汉 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "收据的横线、预印字段和手填内容常常很近。拍照时保留字段名称与整张收据，有助于准确定位。",
+    "image": "assets/images/news-wuhan-20261210.webp"
+  },
+  {
+    "title": "成都家庭账册的月份标题和账目正文，怎样分别记录",
+    "url": "city/chengdu/chengdu-handwriting-note-20261210.html",
+    "keywords": "成都 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "一页账册上可能有月份标题、每日条目和页末结算。整理时逐项标注位置，比统称整页字迹更清楚。",
+    "image": "assets/images/news-chengdu-20261210.webp"
+  },
+  {
+    "title": "南京旧文件夹里的散页，怎样避免整理后认错顺序",
+    "url": "city/nanjing/nanjing-handwriting-note-20261210.html",
+    "keywords": "南京 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "文件夹里没有页码的手稿，按内容接续排列也可能出现不同理解。先记录发现时的状态，再制作临时目录。",
+    "image": "assets/images/news-nanjing-20261210.webp"
+  },
+  {
+    "title": "杭州笔记本拆下来的活页，页码和装订孔都要拍吗",
+    "url": "city/hangzhou/hangzhou-handwriting-note-20261210.html",
+    "keywords": "杭州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "活页纸被取下后容易失去原来顺序。除了纸上的页码，装订孔和相邻页也能帮助说明它曾处于哪里。",
+    "image": "assets/images/news-hangzhou-20261210.webp"
+  },
+  {
+    "title": "深圳手机拍摄的手写纸有透字，正反面怎么留档",
+    "url": "city/shenzhen/shenzhen-handwriting-note-20261210.html",
+    "keywords": "深圳 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "纸张背面的笔迹可能透到正面照片里。翻页前后各拍一张，记录光线和拍摄方向，减少误认。",
+    "image": "assets/images/news-shenzhen-20261210.webp"
+  },
+  {
+    "title": "广州表格上有修订痕迹，手写记录要留哪些照片",
+    "url": "city/guangzhou/guangzhou-handwriting-note-20261210.html",
+    "keywords": "广州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "修订区域可能遮住笔画，也会影响对上下文的理解。拍摄时把整栏和局部都留存，别只留一张近照。",
+    "image": "assets/images/news-guangzhou-20261210.webp"
+  },
+  {
+    "title": "上海整理旧信时，信封和信纸要用同一个编号吗",
+    "url": "city/shanghai/shanghai-handwriting-note-20261210.html",
+    "keywords": "上海 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "信封上的地址和信纸上的正文可能各有一处需要核对。编号可以关联两件材料，同时保留各自身份。",
+    "image": "assets/images/news-shanghai-20261210.webp"
+  },
+  {
+    "title": "北京收到的扫描件边上有黑框，怎样判断它是不是纸边",
+    "url": "city/beijing/beijing-handwriting-note-20261210.html",
+    "keywords": "北京 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "扫描仪盖板、复印边界和纸张阴影都可能形成深色线条。留住完整图像，再描述黑框从哪里开始。",
+    "image": "assets/images/news-beijing-20261210.webp"
+  },
+  {
+    "title": "同一段文字写在便签和表格上，笔迹样本怎样放在一起看",
+    "url": "article/news/handwriting-rhythm-20261210.html",
+    "keywords": " 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "便签提供了书写片段，表格保留了填写位置。整理时把两种材料分开编号，再说明它们如何对应。",
+    "image": "assets/images/news-handwriting-comparison-20261210.webp"
+  },
+  {
     "title": "西安手稿上的日期写在哪里，清单就从哪里记起",
     "url": "city/xian/xian-handwriting-note-20261130.html",
     "keywords": "西安 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
