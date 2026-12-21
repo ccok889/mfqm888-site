@@ -1,5 +1,96 @@
 [
   {
+    "title": "西安手稿在不同光线下颜色不一样，留哪张照片",
+    "url": "city/xian/xian-handwriting-note-20261221.html",
+    "keywords": "西安 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "日光和黄灯会让同一支笔看起来深浅不同，保留两张通常比选一张更有用。",
+    "image": "assets/images/news-xian-20261221.webp"
+  },
+  {
+    "title": "天津旧笔记只有残页时，能从照片保留哪些线索",
+    "url": "city/tianjin/tianjin-handwriting-note-20261221.html",
+    "keywords": "天津 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "残页可能看不到本册页码，但撕边、边距和相邻页仍值得记录。",
+    "image": "assets/images/news-tianjin-20261221.webp"
+  },
+  {
+    "title": "苏州同一工程表单有扫描件和导出件，先看哪个",
+    "url": "city/suzhou/suzhou-handwriting-note-20261221.html",
+    "keywords": "苏州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "扫描件保留纸面状态，导出件可提供印刷模板，二者可以互相对照。",
+    "image": "assets/images/news-suzhou-20261221.webp"
+  },
+  {
+    "title": "重庆材料上的指印和手写线条挨得近，图片如何分区",
+    "url": "city/chongqing/chongqing-handwriting-note-20261221.html",
+    "keywords": "重庆 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "离得近的痕迹在手机近照里容易混成一片，标注时可以先划清观察范围。",
+    "image": "assets/images/news-chongqing-20261221.webp"
+  },
+  {
+    "title": "武汉长条收据拍不进一张照片时怎么记录",
+    "url": "city/wuhan/wuhan-handwriting-note-20261221.html",
+    "keywords": "武汉 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "收据太长，整张照看不清小字，拆成几张又容易分不清接缝。",
+    "image": "assets/images/news-wuhan-20261221.webp"
+  },
+  {
+    "title": "成都家庭材料收在同一袋里，为何仍要分来源",
+    "url": "city/chengdu/chengdu-handwriting-note-20261221.html",
+    "keywords": "成都 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "同袋保存可以说明存放位置，却不一定说明纸张来自同一人或同一时期。",
+    "image": "assets/images/news-chengdu-20261221.webp"
+  },
+  {
+    "title": "南京复印材料背面有批注，单面扫描漏掉了什么",
+    "url": "city/nanjing/nanjing-handwriting-note-20261221.html",
+    "keywords": "南京 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "翻过去才看得到的铅笔记号，也是这张材料目前的一部分。",
+    "image": "assets/images/news-nanjing-20261221.webp"
+  },
+  {
+    "title": "杭州归档夹上有两种日期，登记时该填哪一个",
+    "url": "city/hangzhou/hangzhou-handwriting-note-20261221.html",
+    "keywords": "杭州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "夹子标签、纸上落款和扫描时间通常不是同一件事。",
+    "image": "assets/images/news-hangzhou-20261221.webp"
+  },
+  {
+    "title": "深圳几份手机照片文件名一样，怎样避免传错",
+    "url": "city/shenzhen/shenzhen-handwriting-note-20261221.html",
+    "keywords": "深圳 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "不同手机导出的照片可能重名，合并到一个文件夹时不要直接点替换。",
+    "image": "assets/images/news-shenzhen-20261221.webp"
+  },
+  {
+    "title": "广州旧收据字迹发淡，手机滤镜能帮多少",
+    "url": "city/guangzhou/guangzhou-handwriting-note-20261221.html",
+    "keywords": "广州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "让数字看起来清楚，和让原始线条更可靠，是两件事。",
+    "image": "assets/images/news-guangzhou-20261221.webp"
+  },
+  {
+    "title": "上海多页文件有两处落款，别只写“最后一页”",
+    "url": "city/shanghai/shanghai-handwriting-note-20261221.html",
+    "keywords": "上海 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "正文签署页与附件确认页可能各有一处落款。描述清楚位置，沟通时不容易拿错图。",
+    "image": "assets/images/news-shanghai-20261221.webp"
+  },
+  {
+    "title": "一份材料寄到北京后，拆封前能记下什么",
+    "url": "city/beijing/beijing-handwriting-note-20261221.html",
+    "keywords": "北京 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "快递包装有时是材料流转的线索，拆封后却往往找不到了。",
+    "image": "assets/images/news-beijing-20261221.webp"
+  },
+  {
+    "title": "签名只剩聊天截图，原图还能提供什么",
+    "url": "article/news/handwriting-rhythm-20261221.html",
+    "keywords": " 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "聊天窗口里的一小块截图容易转发，却未必保留整张材料。先找原图，再决定还缺哪些信息。",
+    "image": "assets/images/news-handwriting-comparison-20261221.webp"
+  },
+  {
     "title": "西安手稿照片里压着另一张纸，先移开还是先拍照",
     "url": "city/xian/xian-handwriting-note-20261210.html",
     "keywords": "西安 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
