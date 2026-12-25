@@ -1,5 +1,96 @@
 [
   {
+    "title": "手稿用夹板托着拍，照片里的直线不一定是纸边",
+    "url": "city/xian/xian-handwriting-note-20261225.html",
+    "keywords": "西安 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "深色夹板边缘和纸面阴影可能重在一起。整理照片时，先拍能说明纸张实际边界的角度。",
+    "image": "assets/images/news-xian-20261225.webp"
+  },
+  {
+    "title": "把同一页手稿传给两个人，怎样保证他们在看同一版",
+    "url": "city/tianjin/tianjin-handwriting-note-20261225.html",
+    "keywords": "天津 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "编辑标注后很容易沿用旧文件名，讨论到末尾才发现看的不是一张图。",
+    "image": "assets/images/news-tianjin-20261225.webp"
+  },
+  {
+    "title": "验收清单末页没写项目名称，如何与前页对应",
+    "url": "city/suzhou/suzhou-handwriting-note-20261225.html",
+    "keywords": "苏州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "末页常只剩确认表格。要判断它属于哪份清单，页码、骑缝和收到时的排列比文件名更能说明问题。",
+    "image": "assets/images/news-suzhou-20261225.webp"
+  },
+  {
+    "title": "手写维修记录被订书钉遮住，别先拆钉再拍",
+    "url": "city/chongqing/chongqing-handwriting-note-20261225.html",
+    "keywords": "重庆 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "订钉的位置能说明哪些纸当时在一起。为了照片整齐先拆掉，后续可能难以交代原状。",
+    "image": "assets/images/news-chongqing-20261225.webp"
+  },
+  {
+    "title": "签收联和存根联都留着，别把两联照片认成一张",
+    "url": "city/wuhan/wuhan-handwriting-note-20261225.html",
+    "keywords": "武汉 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "两联印刷样式相近，单凭表头可能分不出谁拍了哪张。可先查纸面有没有标明联次。",
+    "image": "assets/images/news-wuhan-20261225.webp"
+  },
+  {
+    "title": "家庭记事本夹着药店小票，日期能不能相互印证",
+    "url": "city/chengdu/chengdu-handwriting-note-20261225.html",
+    "keywords": "成都 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "小票的打印时间可以记录，夹在日记某页却不能自动给日记定日期。放在一起的缘由也可能需要另查。",
+    "image": "assets/images/news-chengdu-20261225.webp"
+  },
+  {
+    "title": "铅笔写在横线本上，浅笔画不必用滤镜硬拉出来",
+    "url": "city/nanjing/nanjing-handwriting-note-20261225.html",
+    "keywords": "南京 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "能看见纸纹不等于看清了字。浅色笔画受入射角度影响，补拍通常比过度加深图像更实用。",
+    "image": "assets/images/news-nanjing-20261225.webp"
+  },
+  {
+    "title": "活页笔记订错了地方，能不能先调回原来顺序",
+    "url": "city/hangzhou/hangzhou-handwriting-note-20261225.html",
+    "keywords": "杭州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "看起来不顺的页序未必是装错。先让整理后的目录保留当下状态，改用索引表达你认为的阅读顺序。",
+    "image": "assets/images/news-hangzhou-20261225.webp"
+  },
+  {
+    "title": "手机连拍的三张文件照，删之前先看哪一张覆盖最全",
+    "url": "city/shenzhen/shenzhen-handwriting-note-20261225.html",
+    "keywords": "深圳 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "拍摄时间相隔不到一秒，不代表画面内容相同。有的照清楚了中间，有的才拍进末角。",
+    "image": "assets/images/news-shenzhen-20261225.webp"
+  },
+  {
+    "title": "一页收货记录写了两种笔色，怎么做材料说明",
+    "url": "city/guangzhou/guangzhou-handwriting-note-20261225.html",
+    "keywords": "广州 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "先记录颜色在哪里变了，再注明旁边写的是什么。只凭蓝黑两色，不能判断是两个人写的。",
+    "image": "assets/images/news-guangzhou-20261225.webp"
+  },
+  {
+    "title": "旧信的落款太靠边，扫描时别让机器自动裁掉",
+    "url": "city/shanghai/shanghai-handwriting-note-20261225.html",
+    "keywords": "上海 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "自动寻边通常对齐纸张，遇到薄纸、破边或卷角时，画面未必能留下最外侧的字。",
+    "image": "assets/images/news-shanghai-20261225.webp"
+  },
+  {
+    "title": "会议签到表有重名，照片上怎么指明是哪一行",
+    "url": "city/beijing/beijing-handwriting-note-20261225.html",
+    "keywords": "北京 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "两个相同姓名排在同一页时，即使照片里的签字很清楚，转述也容易串行。",
+    "image": "assets/images/news-beijing-20261225.webp"
+  },
+  {
+    "title": "字写得不像平时，就一定有人代签吗？",
+    "url": "article/news/handwriting-rhythm-20261225.html",
+    "keywords": " 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
+    "description": "看到一处陌生的落款，先把差异记下来。纸面位置、书写条件和照片质量都可能改变人的第一眼判断。",
+    "image": "assets/images/news-handwriting-comparison-20261225.webp"
+  },
+  {
     "title": "手稿的两张照片横竖不同，怎么放在一起读",
     "url": "city/xian/xian-handwriting-note-20261223.html",
     "keywords": "西安 模仿笔迹 模仿签名 模仿签字 笔迹鉴定",
